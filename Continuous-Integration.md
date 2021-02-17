@@ -1,5 +1,3 @@
-# Continuous Integration In Glodroid Project
----
 The main purpose of using Continuous Integration in the Glodroid project is to automate the processes of fetching and building AOSP for [the available build platforms](https://github.com/GloDroid/glodroid_manifest/tree/master#supported-devices). This page describes the usage of Continuous Integration mechanism using Jenkins integration system.
 
 **Note:** It is important to note that there are a limited number of users that can run Glodroid Continuous Integration. So, please contact Glodroid Team for providing permissions for user.
